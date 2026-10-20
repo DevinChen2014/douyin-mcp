@@ -1,0 +1,22 @@
+{
+  "name": "socialdatax-douyin",
+  "version": "1.0.0",
+  "description": "SocialDataX: hot search、suggestions、video/user/product search、comments/replies、users/works/series、transcript",
+  "mcpServers": {
+    "socialdatax-douyin": {
+      "httpUrl": "https://mcp.socialdatax.com/douyin/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SOCIALDATAX_API_KEY}"
+      },
+      "timeout": 300000
+    }
+  },
+  "settings": [
+    {
+      "name": "SocialDataX API Key",
+      "description": "Get your own API Key at https://socialdatax.com/ai?from=gemini-cli. Business calls consume SocialDataX credits.",
+      "envVar": "SOCIALDATAX_API_KEY",
+      "sensitive": true
+    }
+  ]
+}
